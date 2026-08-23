@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Ambar | Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!--
+    ===========================================================
+    CABEÇALHO
+    Menu hambúrguer:
+    1. Um <input type="checkbox" id="menu-toggle"> fica escondido.
+    2. O <label for="menu-toggle"> é o ícone (☰) que o usuário clica.
+       Como o "for" aponta pro "id" do checkbox, clicar no label
+       marca/desmarca o checkbox — sem precisar de JS.
+    3. No CSS, usamos o seletor "#menu-toggle:checked ~ .nav"
+       para mostrar o menu somente quando o checkbox está marcado.
+    ===========================================================
+  -->
+
+  <header class="header">
+    <div class="header__top container">
+      <a href="#" class="logo">
+        <img src="imagens/logo.png" alt="Logo Casa Ambar" class="logo__img">
+      </a>
+      <form class="search" role="search">
+        <input type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+
+      <!-- checkbox invisível que guarda o estado (aberto/fechado) do menu -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!--
+    ===========================================================
+    BANNER
+    O banner usa um <img> de fundo com srcset onde o navegador
+    escolhe a versão mais leve pro celular e a mais
+    pesada para um monitor grande.
+    ===========================================================
+  -->
+
+  <section class="banner">
+    <img
+      class="banner__img"
+      src="imagens/banner-1200.png"
+      srcset="
+        imagens/banner-600.png  600w,
+        imagens/banner-1200.png 1200w,
+        imagens/banner-1800.png 1800w
+      "
+      sizes="100vw"
+      alt="Nova coleção Casa Ambar"
+    >
+
+  </section>
+
+  <!--
+    ===========================================================
+    GRID DE PRODUTOS
+    O grid é feito com CSS Grid (ver style.css).
+    Cada <article class="product"> é um item do grid.
+    Em telas grandes -> 4 colunas; em telas pequenas -> 2 colunas.
+    ===========================================================
+  -->
+
+  <main id="catalogo" class="container">
+    <section class="products">
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/bolsa-tote-600.png"
+          srcset="
+            imagens/bolsa-tote-300.png 300w,
+            imagens/bolsa-tote-600.png 600w,
+            imagens/bolsa-tote-900.png 900w
+          "
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Bolsa Tote"
+        >
+        <h3>Bolsa Tote</h3>
+        <p>Coleção Primavera</p>
+      </article>
+
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/carteira-900.png"
+          srcset="
+            imagens/carteira-300.png 300w,
+            imagens/carteira-600.png 600w,
+            imagens/carteira-900.png 900w
+          "
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Carteira Delicada"
+        >
+        <h3>Carteira Delicada</h3>
+        <p>Coleção Primavera</p>
+
+      </article>
+
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/bolsa-croche-600.png"
+          srcset="
+            imagens/bolsa-croche-300.png 300w,
+            imagens/bolsa-croche-600.png 600w,
+            imagens/bolsa-croche-900.png 900w
+          "
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Bolsa Croche"
+        >
+        <h3>Bolsa Croche</h3>
+        <p>Coleção Primavera</p>
+
+      </article>
+
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/bolsa-media-900.png"
+          srcset="
+            imagens/bolsa-media-300.png 300w,
+            imagens/bolsa-media-600.png 600w,
+            imagens/bolsa-media-900.png 900w
+          "
+
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Bolsa Media"
+        >
+        <h3>Bolsa Media</h3>
+        <p>Coleção Primavera</p>
+      </article>
+
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/carteira-mini-600.png"
+          srcset="
+            imagens/carteira-mini-300.png 300w,
+            imagens/carteira-mini-600.png 600w,
+            imagens/carteira-mini-900.png 900w
+          "
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Carteira Mini"
+        >
+        <h3>Carteira Mini</h3>
+        <p>Coleção Primavera</p>
+      </article>
+
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/bolsa-metalizada-600.png"
+          srcset="
+            imagens/bolsa-metalizada-300.png 300w,
+            imagens/bolsa-metalizada-600.png 600w,
+            imagens/bolsa-metalizada-900.png 900w
+          "
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Bolsa Metalizada"
+        >
+        <h3>Bolsa Metalizada</h3>
+        <p>Coleção Primavera</p>
+      </article>
+
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/bolsa-couro-600.png"
+          srcset="
+
+            imagens/bolsa-couro-300.png 300w,
+            imagens/bolsa-couro-600.png 600w,
+            imagens/bolsa-couro-900.png 900w
+          "
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Bolsa Couro Marrom"
+        >
+        <h3>Bolsa Couro Marrom</h3>
+        <p>Coleção Primavera</p>
+      </article>
+
+      <article class="product">
+        <img
+          class="product__img"
+          src="imagens/bolsa-transversal-600.png"
+          srcset="
+            imagens/bolsa-transversal-300.png 300w,
+            imagens/bolsa-transversal-600.png 600w,
+            imagens/bolsa-transversal-900.png 900w
+          "
+          sizes="(max-width: 768px) 50vw, 25vw"
+          alt="Bolsa Transversal"
+        >
+        <h3>Bolsa Transversal</h3>
+        <p>Coleção Primavera</p>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+
+  <footer id="contato" class="footer">
+    <div class="container footer__grid">
+
+      <div id="sobre">
+        <h4>Casa Ambar</h4>
+        <p>Rua das Flores, 123</p>
+        <p>Lontras - SC</p>
+      </div>
+
+      <div class="footer__phone">
+        <p>(99) 9999-999</p>
+      </div>
+
+      <div class="footer__social">
+        <a href="#" aria-label="Rede social 1">◻</a>
+        <a href="#" aria-label="Rede social 2">◻</a>
+        <a href="#" aria-label="Rede social 3">◻</a>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+
+</html>
